@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stu22london.github.io/sitemap.xml
